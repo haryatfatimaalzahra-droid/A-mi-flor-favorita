@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños, Mi Amor</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ffe6f2, #ffb3d9);
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            overflow-x: hidden;
+        }
+        .header {
+            background-image: url('https://upload.wikimedia.org/wikipedia/en/9/9a/Hollow_Knight_Silksong_logo.png'); /* URL actualizada del logo de Silksong */
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        .header h1 {
+            font-size: 3em;
+            color: #fff;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        .rose {
+            font-size: 4em;
+            margin: 20px 0;
+        }
+        button {
+            background: #d63384;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #b02a6a;
+        }
+        .letter {
+            display: none;
+            font-size: 1.1em;
+            line-height: 1.6;
+            text-align: left;
+            margin-top: 30px;
+            padding: 20px;
+            background: #fff5f5;
+            border-left: 5px solid #d63384;
+            border-radius: 10px;
+        }
+        .signature {
+            text-align: right;
+            font-style: italic;
+            margin-top: 20px;
+        }
+        .heart {
+            font-size: 2em;
+            color: #d63384;
+        }
+        audio {
+            display: none;
+        }
+        .back-button {
+            margin-top: 20px;
+            background: #333;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .back-button:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>¡Feliz Cumpleaños, Mi Vida! 🎉</h1>
+    </div>
+    
+    <div class="container">
+        <p>Hoy cumples 20 años, y quiero celebrar contigo este día especial. Haz clic en el botón para leer mi carta de amor y escuchar nuestra canción. 💕🎶</p>
+        <div class="rose">🌹</div>
+        <button onclick="showLetterAndPlayMusic()">Abrir Carta de Fátima a Zahra</button>
+        
+        <audio id="birthdaySong" controls loop>
+            <source src="https://example.com/call-out-my-name.mp3" type="audio/mpeg"> <!-- Reemplaza con tu MP3 -->
+            Tu navegador no soporta audio.
+        </audio>
+        
+        <div id="letter" class="letter">
+            <p><strong>Mi flor favorita 🌹</strong></p>
+            <p>Hoy no solo celebro que cumples 20 años, sino también el increíble privilegio de haber pasado un año a tu lado, conociéndote, amándote, y compartiendo contigo el segundo cumpleaños.</p>
+            <p>Siento una mezcla de felicidad, amor y alegría que me cuesta ponerlo en palabras,porque desde que llegaste, mi mundo tiene color, calma y sentido.</p>
+            <p>Eres mi persona favorita, mi paz y mi caos, el abrazo donde todo tiene solución y la mirada donde siempre quiero quedarme. Has estado conmigo en mis días más bonitos, pero también en los más difíciles, y aun así elegiste quedarte, elegiste amarme, elegiste nosotros.</p>
+            <p>Y eso es algo que valoro más de lo que podré decirte jamás.</p>
+            <p>Gracias por enseñarme lo que es el amor de verdad: ese que no solo dice “te amo”, sino que lo demuestra cada día con paciencia, con apoyo, con ternura.</p>
+            <p>Gracias por hacerme sentir especial, por cuidar de mí incluso cuando no lo pido, y por hacerme reír cuando más lo necesito.</p>
+            <p>Hoy quiero prometerte lo mismo que tú me prometiste, que siempre estaré aquí, en todas tus versiones, en todos tus días, acompañándote, apoyándote y amándote más allá de las palabras.</p>
+            <p>Porque tú no eres solo mi novio, eres mi hogar, mi mejor amigo, y la persona con la que quiero seguir creciendo y soñando.</p>
+            <p>Te amo infinitamente, más de lo que imaginas, y más de lo que podré decirte jamás.</p>
+            <p>Feliz cumpleaños, mi vida. Que este nuevo año te traiga todo lo que mereces y que sigamos cumpliendo muchos más juntos 💞</p>
+            <p class="signature">Con todo mi amor,<br>Tu mariposa favorita 🦋</p>
+        </div>
+        
+        <p class="heart">❤</p>
+        <p>¡Que tengas un día increíble lleno de amor y sorpresas!</p>
+        <a href="index.html" class="back-button">Volver al Sitio de Silksong</a>
+    </div>
+
+    <script>
+        function showLetterAndPlayMusic() {
+            const letter = document.getElementById('letter');
+            const audio = document.getElementById('birthdaySong');
+            letter.style.display = 'block';
+            letter.scrollIntoView({ behavior: 'smooth' });
+            audio.play().catch(error => {
+                console.log('Autoplay bloqueado, haz clic manualmente en el audio si es necesario.');
+            });
+        }
+    </script>
+</body>
+</html>
